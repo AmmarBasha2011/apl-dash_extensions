@@ -1,20 +1,20 @@
 {
-  "name": "dash_extensions",
-  "package": "dash-extensions",
-  "version": "1.0.0",
-  "title": "مكتبة dash_extensions — مكتبة dash_extensions للغة APL للغة APL",
-  "description": "مكتبة dash_extensions للغة APL. كلمات عربية للغة APL تلف حزمة dash_extensions.",
-  "entry": "dash_extensions_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "dash-extensions"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "dash_extensions"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-dash_extensions"
+ "name": "dash_extensions",
+ "package": "dash-extensions",
+ "version": "1.0.0",
+ "title": "مكتبة dash_extensions للغة APL",
+ "description": "مكتبة dash_extensions للغة APL. كلمات عربية للغة APL تلف حزمة dash_extensions.",
+ "entry": "dash_extensions_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "dash-extensions"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "dash_extensions"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-dash_extensions"
 }
